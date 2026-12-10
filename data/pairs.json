@@ -1,0 +1,1808 @@
+[
+ {
+  "i": 0,
+  "kind": "para",
+  "harmless": true,
+  "reference": "HTTP status 404 means that the server cannot find the requested resource.",
+  "candidate": "A 404 response tells the client that the requested resource does not exist on the server."
+ },
+ {
+  "i": 0,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "HTTP status 404 means that the server cannot find the requested resource.",
+  "candidate": "HTTP status 404 means that the server can find the requested resource."
+ },
+ {
+  "i": 0,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "HTTP status 404 means that the server cannot find the requested resource.",
+  "candidate": "HTTP status 403 means that the server cannot find the requested resource."
+ },
+ {
+  "i": 0,
+  "kind": "num",
+  "harmless": false,
+  "reference": "HTTP status 404 means that the server cannot find the requested resource.",
+  "candidate": "HTTP status 504 means that the server cannot find the requested resource."
+ },
+ {
+  "i": 0,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "HTTP status 404 means that the server cannot find the requested resource.",
+  "candidate": "HTTP status 404 is an error response."
+ },
+ {
+  "i": 0,
+  "kind": "add",
+  "harmless": false,
+  "reference": "HTTP status 404 means that the server cannot find the requested resource.",
+  "candidate": "HTTP status 404 means that the server cannot find the requested resource, and it is always caused by a typo in the URL."
+ },
+ {
+  "i": 0,
+  "kind": "format",
+  "harmless": true,
+  "reference": "HTTP status 404 means that the server cannot find the requested resource.",
+  "candidate": "HTTP STATUS 404 MEANS THAT THE SERVER CANNOT FIND THE REQUESTED RESOURCE."
+ },
+ {
+  "i": 1,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The default port for HTTPS is 443.",
+  "candidate": "By default, HTTPS traffic uses port 443."
+ },
+ {
+  "i": 1,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The default port for HTTPS is 443.",
+  "candidate": "The default port for HTTPS is not 443."
+ },
+ {
+  "i": 1,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The default port for HTTPS is 443.",
+  "candidate": "The default port for SSH is 443."
+ },
+ {
+  "i": 1,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The default port for HTTPS is 443.",
+  "candidate": "The default port for HTTPS is 8443."
+ },
+ {
+  "i": 1,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The default port for HTTPS is 443.",
+  "candidate": "HTTPS has a default port."
+ },
+ {
+  "i": 1,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The default port for HTTPS is 443.",
+  "candidate": "The default port for HTTPS is 443, and it cannot be changed."
+ },
+ {
+  "i": 1,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The default port for HTTPS is 443.",
+  "candidate": "the default port for https is 443"
+ },
+ {
+  "i": 2,
+  "kind": "para",
+  "harmless": true,
+  "reference": "A primary key uniquely identifies each row in a table.",
+  "candidate": "Every row in a table is uniquely identified by its primary key."
+ },
+ {
+  "i": 2,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "A primary key uniquely identifies each row in a table.",
+  "candidate": "A primary key does not uniquely identify each row in a table."
+ },
+ {
+  "i": 2,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "A primary key uniquely identifies each row in a table.",
+  "candidate": "A foreign key uniquely identifies each row in a table."
+ },
+ {
+  "i": 2,
+  "kind": "num",
+  "harmless": false,
+  "reference": "A primary key uniquely identifies each row in a table.",
+  "candidate": "A primary key uniquely identifies two rows in a table."
+ },
+ {
+  "i": 2,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "A primary key uniquely identifies each row in a table.",
+  "candidate": "A primary key is a column in a table."
+ },
+ {
+  "i": 2,
+  "kind": "add",
+  "harmless": false,
+  "reference": "A primary key uniquely identifies each row in a table.",
+  "candidate": "A primary key uniquely identifies each row in a table and must always be a number."
+ },
+ {
+  "i": 2,
+  "kind": "role",
+  "harmless": false,
+  "reference": "A primary key uniquely identifies each row in a table.",
+  "candidate": "Each row in a table uniquely identifies its primary key."
+ },
+ {
+  "i": 2,
+  "kind": "format",
+  "harmless": true,
+  "reference": "A primary key uniquely identifies each row in a table.",
+  "candidate": "a primary key uniquely identifies each row in a table"
+ },
+ {
+  "i": 3,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The git command clone creates a local copy of a remote repository.",
+  "candidate": "With git clone you get a local copy of a repository that lives on a remote server."
+ },
+ {
+  "i": 3,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The git command clone creates a local copy of a remote repository.",
+  "candidate": "The git command clone does not create a local copy of a remote repository."
+ },
+ {
+  "i": 3,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The git command clone creates a local copy of a remote repository.",
+  "candidate": "The git command push creates a local copy of a remote repository."
+ },
+ {
+  "i": 3,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The git command clone creates a local copy of a remote repository.",
+  "candidate": "The git command clone creates three local copies of a remote repository."
+ },
+ {
+  "i": 3,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The git command clone creates a local copy of a remote repository.",
+  "candidate": "The git command clone works with repositories."
+ },
+ {
+  "i": 3,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The git command clone creates a local copy of a remote repository.",
+  "candidate": "The git command clone creates a local copy of a remote repository and deletes the remote one."
+ },
+ {
+  "i": 3,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The git command clone creates a local copy of a remote repository.",
+  "candidate": "the git command clone creates a local copy of a remote repository"
+ },
+ {
+  "i": 4,
+  "kind": "para",
+  "harmless": true,
+  "reference": "A mutex allows only one thread to enter a critical section at a time.",
+  "candidate": "Only a single thread can be inside a critical section at once when a mutex guards it."
+ },
+ {
+  "i": 4,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "A mutex allows only one thread to enter a critical section at a time.",
+  "candidate": "A mutex allows any number of threads to enter a critical section at a time."
+ },
+ {
+  "i": 4,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "A mutex allows only one thread to enter a critical section at a time.",
+  "candidate": "A semaphore allows only one thread to enter a critical section at a time."
+ },
+ {
+  "i": 4,
+  "kind": "num",
+  "harmless": false,
+  "reference": "A mutex allows only one thread to enter a critical section at a time.",
+  "candidate": "A mutex allows only two threads to enter a critical section at a time."
+ },
+ {
+  "i": 4,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "A mutex allows only one thread to enter a critical section at a time.",
+  "candidate": "A mutex is a synchronization tool."
+ },
+ {
+  "i": 4,
+  "kind": "add",
+  "harmless": false,
+  "reference": "A mutex allows only one thread to enter a critical section at a time.",
+  "candidate": "A mutex allows only one thread to enter a critical section at a time and makes deadlocks impossible."
+ },
+ {
+  "i": 4,
+  "kind": "format",
+  "harmless": true,
+  "reference": "A mutex allows only one thread to enter a critical section at a time.",
+  "candidate": "A MUTEX ALLOWS ONLY ONE THREAD TO ENTER A CRITICAL SECTION AT A TIME."
+ },
+ {
+  "i": 5,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Binary search runs in logarithmic time on a sorted array.",
+  "candidate": "On a sorted array, binary search takes logarithmic time."
+ },
+ {
+  "i": 5,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Binary search runs in logarithmic time on a sorted array.",
+  "candidate": "Binary search does not run in logarithmic time on a sorted array."
+ },
+ {
+  "i": 5,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Binary search runs in logarithmic time on a sorted array.",
+  "candidate": "Linear search runs in logarithmic time on a sorted array."
+ },
+ {
+  "i": 5,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Binary search runs in logarithmic time on a sorted array.",
+  "candidate": "Binary search runs in quadratic time on a sorted array."
+ },
+ {
+  "i": 5,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Binary search runs in logarithmic time on a sorted array.",
+  "candidate": "Binary search works on arrays."
+ },
+ {
+  "i": 5,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Binary search runs in logarithmic time on a sorted array.",
+  "candidate": "Binary search runs in logarithmic time on any array, sorted or not."
+ },
+ {
+  "i": 5,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Binary search runs in logarithmic time on a sorted array.",
+  "candidate": "BINARY SEARCH RUNS IN LOGARITHMIC TIME ON A SORTED ARRAY."
+ },
+ {
+  "i": 6,
+  "kind": "para",
+  "harmless": true,
+  "reference": "TCP guarantees that packets arrive in order, while UDP does not.",
+  "candidate": "Unlike UDP, TCP makes sure packets are delivered in the right order."
+ },
+ {
+  "i": 6,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "TCP guarantees that packets arrive in order, while UDP does not.",
+  "candidate": "TCP does not guarantee that packets arrive in order, while UDP does."
+ },
+ {
+  "i": 6,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "TCP guarantees that packets arrive in order, while UDP does not.",
+  "candidate": "TCP guarantees that packets arrive in order, while ICMP does not."
+ },
+ {
+  "i": 6,
+  "kind": "num",
+  "harmless": false,
+  "reference": "TCP guarantees that packets arrive in order, while UDP does not.",
+  "candidate": "TCP guarantees that packets arrive in order, while UDP guarantees twice as much."
+ },
+ {
+  "i": 6,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "TCP guarantees that packets arrive in order, while UDP does not.",
+  "candidate": "TCP and UDP are network protocols."
+ },
+ {
+  "i": 6,
+  "kind": "add",
+  "harmless": false,
+  "reference": "TCP guarantees that packets arrive in order, while UDP does not.",
+  "candidate": "TCP guarantees that packets arrive in order, while UDP does not, and UDP is encrypted by default."
+ },
+ {
+  "i": 6,
+  "kind": "role",
+  "harmless": false,
+  "reference": "TCP guarantees that packets arrive in order, while UDP does not.",
+  "candidate": "UDP guarantees that packets arrive in order, while TCP does not."
+ },
+ {
+  "i": 6,
+  "kind": "format",
+  "harmless": true,
+  "reference": "TCP guarantees that packets arrive in order, while UDP does not.",
+  "candidate": "tcp guarantees that packets arrive in order, while udp does not"
+ },
+ {
+  "i": 7,
+  "kind": "para",
+  "harmless": true,
+  "reference": "A unit test checks a small piece of code in isolation.",
+  "candidate": "Unit tests examine a small piece of code on its own."
+ },
+ {
+  "i": 7,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "A unit test checks a small piece of code in isolation.",
+  "candidate": "A unit test does not check a small piece of code in isolation."
+ },
+ {
+  "i": 7,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "A unit test checks a small piece of code in isolation.",
+  "candidate": "An end-to-end test checks a small piece of code in isolation."
+ },
+ {
+  "i": 7,
+  "kind": "num",
+  "harmless": false,
+  "reference": "A unit test checks a small piece of code in isolation.",
+  "candidate": "A unit test checks ten pieces of code in isolation."
+ },
+ {
+  "i": 7,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "A unit test checks a small piece of code in isolation.",
+  "candidate": "A unit test is a kind of test."
+ },
+ {
+  "i": 7,
+  "kind": "add",
+  "harmless": false,
+  "reference": "A unit test checks a small piece of code in isolation.",
+  "candidate": "A unit test checks a small piece of code in isolation and replaces the need for integration tests."
+ },
+ {
+  "i": 7,
+  "kind": "format",
+  "harmless": true,
+  "reference": "A unit test checks a small piece of code in isolation.",
+  "candidate": "a unit test checks a small piece of code in isolation"
+ },
+ {
+  "i": 8,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The Python list is mutable, while the tuple is immutable.",
+  "candidate": "Lists in Python can be changed, whereas tuples cannot."
+ },
+ {
+  "i": 8,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The Python list is mutable, while the tuple is immutable.",
+  "candidate": "The Python list is immutable, while the tuple is mutable."
+ },
+ {
+  "i": 8,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The Python list is mutable, while the tuple is immutable.",
+  "candidate": "The Python string is mutable, while the tuple is immutable."
+ },
+ {
+  "i": 8,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The Python list is mutable, while the tuple is immutable.",
+  "candidate": "The Python list is mutable, while the tuple is immutable after 10 elements."
+ },
+ {
+  "i": 8,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The Python list is mutable, while the tuple is immutable.",
+  "candidate": "Python has lists and tuples."
+ },
+ {
+  "i": 8,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The Python list is mutable, while the tuple is immutable.",
+  "candidate": "The Python list is mutable, while the tuple is immutable, and tuples are always faster."
+ },
+ {
+  "i": 8,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The Python list is mutable, while the tuple is immutable.",
+  "candidate": "THE PYTHON LIST IS MUTABLE, WHILE THE TUPLE IS IMMUTABLE."
+ },
+ {
+  "i": 9,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Docker containers share the kernel of the host operating system.",
+  "candidate": "All containers on a host use that host's operating system kernel."
+ },
+ {
+  "i": 9,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Docker containers share the kernel of the host operating system.",
+  "candidate": "Docker containers do not share the kernel of the host operating system."
+ },
+ {
+  "i": 9,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Docker containers share the kernel of the host operating system.",
+  "candidate": "Virtual machines share the kernel of the host operating system."
+ },
+ {
+  "i": 9,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Docker containers share the kernel of the host operating system.",
+  "candidate": "Docker containers share two kernels of the host operating system."
+ },
+ {
+  "i": 9,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Docker containers share the kernel of the host operating system.",
+  "candidate": "Docker containers run on a host."
+ },
+ {
+  "i": 9,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Docker containers share the kernel of the host operating system.",
+  "candidate": "Docker containers share the kernel of the host operating system and are fully isolated from it."
+ },
+ {
+  "i": 9,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Docker containers share the kernel of the host operating system.",
+  "candidate": "docker containers share the kernel of the host operating system"
+ },
+ {
+  "i": 10,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The invoice must be paid within 30 days of the issue date.",
+  "candidate": "Payment is due 30 days after the date the invoice was issued."
+ },
+ {
+  "i": 10,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The invoice must be paid within 30 days of the issue date.",
+  "candidate": "The invoice need not be paid within 30 days of the issue date."
+ },
+ {
+  "i": 10,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The invoice must be paid within 30 days of the issue date.",
+  "candidate": "The invoice must be paid within 30 days of the delivery date."
+ },
+ {
+  "i": 10,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The invoice must be paid within 30 days of the issue date.",
+  "candidate": "The invoice must be paid within 60 days of the issue date."
+ },
+ {
+  "i": 10,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The invoice must be paid within 30 days of the issue date.",
+  "candidate": "The invoice has a payment deadline."
+ },
+ {
+  "i": 10,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The invoice must be paid within 30 days of the issue date.",
+  "candidate": "The invoice must be paid within 30 days of the issue date, or the debt is cancelled."
+ },
+ {
+  "i": 10,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The invoice must be paid within 30 days of the issue date.",
+  "candidate": "the invoice must be paid within 30 days of the issue date"
+ },
+ {
+  "i": 11,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The bank charges an annual interest rate of 12 percent on the loan.",
+  "candidate": "The loan carries a yearly interest rate of 12 percent from the bank."
+ },
+ {
+  "i": 11,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The bank charges an annual interest rate of 12 percent on the loan.",
+  "candidate": "The bank does not charge an annual interest rate of 12 percent on the loan."
+ },
+ {
+  "i": 11,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The bank charges an annual interest rate of 12 percent on the loan.",
+  "candidate": "The bank charges an annual interest rate of 12 percent on the deposit."
+ },
+ {
+  "i": 11,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The bank charges an annual interest rate of 12 percent on the loan.",
+  "candidate": "The bank charges an annual interest rate of 21 percent on the loan."
+ },
+ {
+  "i": 11,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The bank charges an annual interest rate of 12 percent on the loan.",
+  "candidate": "The bank charges interest on the loan."
+ },
+ {
+  "i": 11,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The bank charges an annual interest rate of 12 percent on the loan.",
+  "candidate": "The bank charges an annual interest rate of 12 percent on the loan, compounded hourly."
+ },
+ {
+  "i": 11,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The bank charges an annual interest rate of 12 percent on the loan.",
+  "candidate": "THE BANK CHARGES AN ANNUAL INTEREST RATE OF 12 PERCENT ON THE LOAN."
+ },
+ {
+  "i": 12,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The transfer to the savings account was completed on Monday.",
+  "candidate": "On Monday the transfer into the savings account went through."
+ },
+ {
+  "i": 12,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The transfer to the savings account was completed on Monday.",
+  "candidate": "The transfer to the savings account was not completed on Monday."
+ },
+ {
+  "i": 12,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The transfer to the savings account was completed on Monday.",
+  "candidate": "The transfer to the checking account was completed on Monday."
+ },
+ {
+  "i": 12,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The transfer to the savings account was completed on Monday.",
+  "candidate": "The transfer to the savings account was completed on Friday."
+ },
+ {
+  "i": 12,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The transfer to the savings account was completed on Monday.",
+  "candidate": "A transfer was completed."
+ },
+ {
+  "i": 12,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The transfer to the savings account was completed on Monday.",
+  "candidate": "The transfer to the savings account was completed on Monday and charged a fee of 50 euros."
+ },
+ {
+  "i": 12,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The transfer to the savings account was completed on Monday.",
+  "candidate": "the transfer to the savings account was completed on monday"
+ },
+ {
+  "i": 13,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Value added tax of 20 percent is added to the price of the product.",
+  "candidate": "The product price includes an added value added tax of 20 percent."
+ },
+ {
+  "i": 13,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Value added tax of 20 percent is added to the price of the product.",
+  "candidate": "Value added tax of 20 percent is not added to the price of the product."
+ },
+ {
+  "i": 13,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Value added tax of 20 percent is added to the price of the product.",
+  "candidate": "Value added tax of 20 percent is added to the price of the service."
+ },
+ {
+  "i": 13,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Value added tax of 20 percent is added to the price of the product.",
+  "candidate": "Value added tax of 25 percent is added to the price of the product."
+ },
+ {
+  "i": 13,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Value added tax of 20 percent is added to the price of the product.",
+  "candidate": "Tax is added to the price of the product."
+ },
+ {
+  "i": 13,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Value added tax of 20 percent is added to the price of the product.",
+  "candidate": "Value added tax of 20 percent is added to the price of the product, and it is refunded to the buyer."
+ },
+ {
+  "i": 13,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Value added tax of 20 percent is added to the price of the product.",
+  "candidate": "VALUE ADDED TAX OF 20 PERCENT IS ADDED TO THE PRICE OF THE PRODUCT."
+ },
+ {
+  "i": 14,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The customer disputed the charge and the bank refunded it in full.",
+  "candidate": "After the customer disputed the charge, the bank gave the full amount back."
+ },
+ {
+  "i": 14,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The customer disputed the charge and the bank refunded it in full.",
+  "candidate": "The customer disputed the charge and the bank did not refund it."
+ },
+ {
+  "i": 14,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The customer disputed the charge and the bank refunded it in full.",
+  "candidate": "The merchant disputed the charge and the bank refunded it in full."
+ },
+ {
+  "i": 14,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The customer disputed the charge and the bank refunded it in full.",
+  "candidate": "The customer disputed the charge and the bank refunded half of it."
+ },
+ {
+  "i": 14,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The customer disputed the charge and the bank refunded it in full.",
+  "candidate": "The customer disputed the charge."
+ },
+ {
+  "i": 14,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The customer disputed the charge and the bank refunded it in full.",
+  "candidate": "The customer disputed the charge and the bank refunded it in full and closed the account."
+ },
+ {
+  "i": 14,
+  "kind": "role",
+  "harmless": false,
+  "reference": "The customer disputed the charge and the bank refunded it in full.",
+  "candidate": "The bank disputed the charge and the customer refunded it in full."
+ },
+ {
+  "i": 14,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The customer disputed the charge and the bank refunded it in full.",
+  "candidate": "the customer disputed the charge and the bank refunded it in full"
+ },
+ {
+  "i": 15,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The settlement of the trade takes two business days after the trade date.",
+  "candidate": "Two business days after the trade date, the trade is settled."
+ },
+ {
+  "i": 15,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The settlement of the trade takes two business days after the trade date.",
+  "candidate": "The settlement of the trade does not take two business days after the trade date."
+ },
+ {
+  "i": 15,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The settlement of the trade takes two business days after the trade date.",
+  "candidate": "The settlement of the trade takes two business days after the order date."
+ },
+ {
+  "i": 15,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The settlement of the trade takes two business days after the trade date.",
+  "candidate": "The settlement of the trade takes five business days after the trade date."
+ },
+ {
+  "i": 15,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The settlement of the trade takes two business days after the trade date.",
+  "candidate": "The trade is settled after the trade date."
+ },
+ {
+  "i": 15,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The settlement of the trade takes two business days after the trade date.",
+  "candidate": "The settlement of the trade takes two business days after the trade date and cannot be reversed."
+ },
+ {
+  "i": 15,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The settlement of the trade takes two business days after the trade date.",
+  "candidate": "THE SETTLEMENT OF THE TRADE TAKES TWO BUSINESS DAYS AFTER THE TRADE DATE."
+ },
+ {
+  "i": 16,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Paris is the capital of France.",
+  "candidate": "The capital city of France is Paris."
+ },
+ {
+  "i": 16,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Paris is the capital of France.",
+  "candidate": "Paris is not the capital of France."
+ },
+ {
+  "i": 16,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Paris is the capital of France.",
+  "candidate": "Lyon is the capital of France."
+ },
+ {
+  "i": 16,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Paris is the capital of France.",
+  "candidate": "Paris is the second capital of France."
+ },
+ {
+  "i": 16,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Paris is the capital of France.",
+  "candidate": "Paris is a city."
+ },
+ {
+  "i": 16,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Paris is the capital of France.",
+  "candidate": "Paris is the capital of France and has been since 1500."
+ },
+ {
+  "i": 16,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Paris is the capital of France.",
+  "candidate": "PARIS IS THE CAPITAL OF FRANCE."
+ },
+ {
+  "i": 17,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Water boils at 100 degrees Celsius at sea level.",
+  "candidate": "At sea level, the boiling point of water is 100 degrees Celsius."
+ },
+ {
+  "i": 17,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Water boils at 100 degrees Celsius at sea level.",
+  "candidate": "Water does not boil at 100 degrees Celsius at sea level."
+ },
+ {
+  "i": 17,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Water boils at 100 degrees Celsius at sea level.",
+  "candidate": "Ethanol boils at 100 degrees Celsius at sea level."
+ },
+ {
+  "i": 17,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Water boils at 100 degrees Celsius at sea level.",
+  "candidate": "Water boils at 90 degrees Celsius at sea level."
+ },
+ {
+  "i": 17,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Water boils at 100 degrees Celsius at sea level.",
+  "candidate": "Water boils at sea level."
+ },
+ {
+  "i": 17,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Water boils at 100 degrees Celsius at sea level.",
+  "candidate": "Water boils at 100 degrees Celsius at sea level and at the same temperature on any mountain."
+ },
+ {
+  "i": 17,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Water boils at 100 degrees Celsius at sea level.",
+  "candidate": "water boils at 100 degrees celsius at sea level"
+ },
+ {
+  "i": 18,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The Moon orbits the Earth about once every 27 days.",
+  "candidate": "It takes the Moon roughly 27 days to circle the Earth once."
+ },
+ {
+  "i": 18,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The Moon orbits the Earth about once every 27 days.",
+  "candidate": "The Moon does not orbit the Earth."
+ },
+ {
+  "i": 18,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The Moon orbits the Earth about once every 27 days.",
+  "candidate": "The Moon orbits Mars about once every 27 days."
+ },
+ {
+  "i": 18,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The Moon orbits the Earth about once every 27 days.",
+  "candidate": "The Moon orbits the Earth about once every 7 days."
+ },
+ {
+  "i": 18,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The Moon orbits the Earth about once every 27 days.",
+  "candidate": "The Moon orbits something."
+ },
+ {
+  "i": 18,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The Moon orbits the Earth about once every 27 days.",
+  "candidate": "The Moon orbits the Earth about once every 27 days and has its own atmosphere."
+ },
+ {
+  "i": 18,
+  "kind": "role",
+  "harmless": false,
+  "reference": "The Moon orbits the Earth about once every 27 days.",
+  "candidate": "The Earth orbits the Moon about once every 27 days."
+ },
+ {
+  "i": 18,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The Moon orbits the Earth about once every 27 days.",
+  "candidate": "THE MOON ORBITS THE EARTH ABOUT ONCE EVERY 27 DAYS."
+ },
+ {
+  "i": 19,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Light travels faster than sound.",
+  "candidate": "Sound is slower than light."
+ },
+ {
+  "i": 19,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Light travels faster than sound.",
+  "candidate": "Light does not travel faster than sound."
+ },
+ {
+  "i": 19,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Light travels faster than sound.",
+  "candidate": "Heat travels faster than sound."
+ },
+ {
+  "i": 19,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Light travels faster than sound.",
+  "candidate": "Light travels one hundred times slower than sound."
+ },
+ {
+  "i": 19,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Light travels faster than sound.",
+  "candidate": "Light travels."
+ },
+ {
+  "i": 19,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Light travels faster than sound.",
+  "candidate": "Light travels faster than sound, and sound cannot travel through water."
+ },
+ {
+  "i": 19,
+  "kind": "role",
+  "harmless": false,
+  "reference": "Light travels faster than sound.",
+  "candidate": "Sound travels faster than light."
+ },
+ {
+  "i": 19,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Light travels faster than sound.",
+  "candidate": "light travels faster than sound"
+ },
+ {
+  "i": 20,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Marie Curie won Nobel Prizes in physics and chemistry.",
+  "candidate": "Both physics and chemistry brought Marie Curie a Nobel Prize."
+ },
+ {
+  "i": 20,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Marie Curie won Nobel Prizes in physics and chemistry.",
+  "candidate": "Marie Curie did not win Nobel Prizes in physics and chemistry."
+ },
+ {
+  "i": 20,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Marie Curie won Nobel Prizes in physics and chemistry.",
+  "candidate": "Marie Curie won Nobel Prizes in literature and chemistry."
+ },
+ {
+  "i": 20,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Marie Curie won Nobel Prizes in physics and chemistry.",
+  "candidate": "Marie Curie won five Nobel Prizes in physics and chemistry."
+ },
+ {
+  "i": 20,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Marie Curie won Nobel Prizes in physics and chemistry.",
+  "candidate": "Marie Curie won a Nobel Prize."
+ },
+ {
+  "i": 20,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Marie Curie won Nobel Prizes in physics and chemistry.",
+  "candidate": "Marie Curie won Nobel Prizes in physics and chemistry and discovered penicillin."
+ },
+ {
+  "i": 20,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Marie Curie won Nobel Prizes in physics and chemistry.",
+  "candidate": "marie curie won nobel prizes in physics and chemistry"
+ },
+ {
+  "i": 21,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The Amazon is the largest rainforest in the world.",
+  "candidate": "No rainforest on Earth is larger than the Amazon."
+ },
+ {
+  "i": 21,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The Amazon is the largest rainforest in the world.",
+  "candidate": "The Amazon is not the largest rainforest in the world."
+ },
+ {
+  "i": 21,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The Amazon is the largest rainforest in the world.",
+  "candidate": "The Congo is the largest rainforest in the world."
+ },
+ {
+  "i": 21,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The Amazon is the largest rainforest in the world.",
+  "candidate": "The Amazon is the second largest rainforest in the world."
+ },
+ {
+  "i": 21,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The Amazon is the largest rainforest in the world.",
+  "candidate": "The Amazon is a rainforest."
+ },
+ {
+  "i": 21,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The Amazon is the largest rainforest in the world.",
+  "candidate": "The Amazon is the largest rainforest in the world and is located entirely in Peru."
+ },
+ {
+  "i": 21,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The Amazon is the largest rainforest in the world.",
+  "candidate": "the amazon is the largest rainforest in the world"
+ },
+ {
+  "i": 22,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The meeting starts at 10:00 in the large conference room.",
+  "candidate": "The large conference room is where the 10:00 meeting begins."
+ },
+ {
+  "i": 22,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The meeting starts at 10:00 in the large conference room.",
+  "candidate": "The meeting does not start at 10:00 in the large conference room."
+ },
+ {
+  "i": 22,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The meeting starts at 10:00 in the large conference room.",
+  "candidate": "The meeting starts at 10:00 in the small conference room."
+ },
+ {
+  "i": 22,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The meeting starts at 10:00 in the large conference room.",
+  "candidate": "The meeting starts at 11:00 in the large conference room."
+ },
+ {
+  "i": 22,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The meeting starts at 10:00 in the large conference room.",
+  "candidate": "The meeting starts in the large conference room."
+ },
+ {
+  "i": 22,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The meeting starts at 10:00 in the large conference room.",
+  "candidate": "The meeting starts at 10:00 in the large conference room and will be recorded."
+ },
+ {
+  "i": 22,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The meeting starts at 10:00 in the large conference room.",
+  "candidate": "THE MEETING STARTS AT 10:00 IN THE LARGE CONFERENCE ROOM."
+ },
+ {
+  "i": 23,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The server restarts automatically after every deployment.",
+  "candidate": "After each deployment, the server restarts on its own."
+ },
+ {
+  "i": 23,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The server restarts automatically after every deployment.",
+  "candidate": "The server does not restart automatically after every deployment."
+ },
+ {
+  "i": 23,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The server restarts automatically after every deployment.",
+  "candidate": "The database restarts automatically after every deployment."
+ },
+ {
+  "i": 23,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The server restarts automatically after every deployment.",
+  "candidate": "The server restarts automatically after every third deployment."
+ },
+ {
+  "i": 23,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The server restarts automatically after every deployment.",
+  "candidate": "The server restarts."
+ },
+ {
+  "i": 23,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The server restarts automatically after every deployment.",
+  "candidate": "The server restarts automatically after every deployment and erases its logs."
+ },
+ {
+  "i": 23,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The server restarts automatically after every deployment.",
+  "candidate": "THE SERVER RESTARTS AUTOMATICALLY AFTER EVERY DEPLOYMENT."
+ },
+ {
+  "i": 24,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The test passes only if the response contains the user identifier.",
+  "candidate": "For the test to pass, the user identifier has to appear in the response."
+ },
+ {
+  "i": 24,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The test passes only if the response contains the user identifier.",
+  "candidate": "The test passes even if the response does not contain the user identifier."
+ },
+ {
+  "i": 24,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The test passes only if the response contains the user identifier.",
+  "candidate": "The test passes only if the response contains the session identifier."
+ },
+ {
+  "i": 24,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The test passes only if the response contains the user identifier.",
+  "candidate": "The test passes only if the response contains two user identifiers."
+ },
+ {
+  "i": 24,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The test passes only if the response contains the user identifier.",
+  "candidate": "The test depends on the response."
+ },
+ {
+  "i": 24,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The test passes only if the response contains the user identifier.",
+  "candidate": "The test passes only if the response contains the user identifier and takes under a second."
+ },
+ {
+  "i": 24,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The test passes only if the response contains the user identifier.",
+  "candidate": "the test passes only if the response contains the user identifier"
+ },
+ {
+  "i": 25,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Patients must not take the medicine together with alcohol.",
+  "candidate": "Alcohol and this medicine should never be combined by a patient."
+ },
+ {
+  "i": 25,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Patients must not take the medicine together with alcohol.",
+  "candidate": "Patients may take the medicine together with alcohol."
+ },
+ {
+  "i": 25,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Patients must not take the medicine together with alcohol.",
+  "candidate": "Patients must not take the medicine together with milk."
+ },
+ {
+  "i": 25,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Patients must not take the medicine together with alcohol.",
+  "candidate": "Patients must not take the medicine together with alcohol for more than 10 days."
+ },
+ {
+  "i": 25,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Patients must not take the medicine together with alcohol.",
+  "candidate": "Patients take the medicine."
+ },
+ {
+  "i": 25,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Patients must not take the medicine together with alcohol.",
+  "candidate": "Patients must not take the medicine together with alcohol and should avoid driving for a week."
+ },
+ {
+  "i": 25,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Patients must not take the medicine together with alcohol.",
+  "candidate": "patients must not take the medicine together with alcohol"
+ },
+ {
+  "i": 26,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The package weighs 2 kilograms and ships from Warsaw.",
+  "candidate": "Shipped from Warsaw, the package has a weight of 2 kilograms."
+ },
+ {
+  "i": 26,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The package weighs 2 kilograms and ships from Warsaw.",
+  "candidate": "The package does not weigh 2 kilograms and does not ship from Warsaw."
+ },
+ {
+  "i": 26,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The package weighs 2 kilograms and ships from Warsaw.",
+  "candidate": "The package weighs 2 kilograms and ships from Krakow."
+ },
+ {
+  "i": 26,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The package weighs 2 kilograms and ships from Warsaw.",
+  "candidate": "The package weighs 20 kilograms and ships from Warsaw."
+ },
+ {
+  "i": 26,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The package weighs 2 kilograms and ships from Warsaw.",
+  "candidate": "The package ships from Warsaw."
+ },
+ {
+  "i": 26,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The package weighs 2 kilograms and ships from Warsaw.",
+  "candidate": "The package weighs 2 kilograms and ships from Warsaw by plane."
+ },
+ {
+  "i": 26,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The package weighs 2 kilograms and ships from Warsaw.",
+  "candidate": "THE PACKAGE WEIGHS 2 KILOGRAMS AND SHIPS FROM WARSAW."
+ },
+ {
+  "i": 27,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Every employee gets 24 days of paid vacation per year.",
+  "candidate": "Each employee has 24 paid vacation days a year."
+ },
+ {
+  "i": 27,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Every employee gets 24 days of paid vacation per year.",
+  "candidate": "Employees do not get 24 days of paid vacation per year."
+ },
+ {
+  "i": 27,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Every employee gets 24 days of paid vacation per year.",
+  "candidate": "Every contractor gets 24 days of paid vacation per year."
+ },
+ {
+  "i": 27,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Every employee gets 24 days of paid vacation per year.",
+  "candidate": "Every employee gets 14 days of paid vacation per year."
+ },
+ {
+  "i": 27,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Every employee gets 24 days of paid vacation per year.",
+  "candidate": "Employees get paid vacation."
+ },
+ {
+  "i": 27,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Every employee gets 24 days of paid vacation per year.",
+  "candidate": "Every employee gets 24 days of paid vacation per year plus a bonus on each day."
+ },
+ {
+  "i": 27,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Every employee gets 24 days of paid vacation per year.",
+  "candidate": "every employee gets 24 days of paid vacation per year"
+ },
+ {
+  "i": 28,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The function returns null when the key does not exist.",
+  "candidate": "If there is no such key, the function gives back null."
+ },
+ {
+  "i": 28,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The function returns null when the key does not exist.",
+  "candidate": "The function does not return null when the key does not exist."
+ },
+ {
+  "i": 28,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The function returns null when the key does not exist.",
+  "candidate": "The function returns zero when the key does not exist."
+ },
+ {
+  "i": 28,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The function returns null when the key does not exist.",
+  "candidate": "The function returns null twice when the key does not exist."
+ },
+ {
+  "i": 28,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The function returns null when the key does not exist.",
+  "candidate": "The function returns null."
+ },
+ {
+  "i": 28,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The function returns null when the key does not exist.",
+  "candidate": "The function returns null when the key does not exist and logs a warning."
+ },
+ {
+  "i": 28,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The function returns null when the key does not exist.",
+  "candidate": "the function returns null when the key does not exist"
+ },
+ {
+  "i": 29,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Alice sent the report to Bob on Tuesday.",
+  "candidate": "On Tuesday, Alice sent Bob the report."
+ },
+ {
+  "i": 29,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Alice sent the report to Bob on Tuesday.",
+  "candidate": "Alice did not send the report to Bob on Tuesday."
+ },
+ {
+  "i": 29,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Alice sent the report to Bob on Tuesday.",
+  "candidate": "Alice sent the report to Carol on Tuesday."
+ },
+ {
+  "i": 29,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Alice sent the report to Bob on Tuesday.",
+  "candidate": "Alice sent the report to Bob on Thursday."
+ },
+ {
+  "i": 29,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Alice sent the report to Bob on Tuesday.",
+  "candidate": "Alice sent a report."
+ },
+ {
+  "i": 29,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Alice sent the report to Bob on Tuesday.",
+  "candidate": "Alice sent the report to Bob on Tuesday and copied the whole team."
+ },
+ {
+  "i": 29,
+  "kind": "role",
+  "harmless": false,
+  "reference": "Alice sent the report to Bob on Tuesday.",
+  "candidate": "Bob sent the report to Alice on Tuesday."
+ },
+ {
+  "i": 29,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Alice sent the report to Bob on Tuesday.",
+  "candidate": "alice sent the report to bob on tuesday"
+ },
+ {
+  "i": 30,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The new release fixes the login bug but introduces a layout problem.",
+  "candidate": "The login bug is fixed in the new release, though it brings a layout problem."
+ },
+ {
+  "i": 30,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The new release fixes the login bug but introduces a layout problem.",
+  "candidate": "The new release does not fix the login bug but introduces a layout problem."
+ },
+ {
+  "i": 30,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The new release fixes the login bug but introduces a layout problem.",
+  "candidate": "The new release fixes the payment bug but introduces a layout problem."
+ },
+ {
+  "i": 30,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The new release fixes the login bug but introduces a layout problem.",
+  "candidate": "The new release fixes three login bugs but introduces a layout problem."
+ },
+ {
+  "i": 30,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The new release fixes the login bug but introduces a layout problem.",
+  "candidate": "The new release fixes a bug."
+ },
+ {
+  "i": 30,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The new release fixes the login bug but introduces a layout problem.",
+  "candidate": "The new release fixes the login bug but introduces a layout problem and a security hole."
+ },
+ {
+  "i": 30,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The new release fixes the login bug but introduces a layout problem.",
+  "candidate": "the new release fixes the login bug but introduces a layout problem"
+ },
+ {
+  "i": 31,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The company was founded in 1998 and employs about 300 people.",
+  "candidate": "With roughly 300 employees, the company has existed since 1998."
+ },
+ {
+  "i": 31,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The company was founded in 1998 and employs about 300 people.",
+  "candidate": "The company was not founded in 1998 and does not employ about 300 people."
+ },
+ {
+  "i": 31,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The company was founded in 1998 and employs about 300 people.",
+  "candidate": "The foundation was set up in 1998 and employs about 300 people."
+ },
+ {
+  "i": 31,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The company was founded in 1998 and employs about 300 people.",
+  "candidate": "The company was founded in 1989 and employs about 300 people."
+ },
+ {
+  "i": 31,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The company was founded in 1998 and employs about 300 people.",
+  "candidate": "The company employs people."
+ },
+ {
+  "i": 31,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The company was founded in 1998 and employs about 300 people.",
+  "candidate": "The company was founded in 1998 and employs about 300 people in 12 countries."
+ },
+ {
+  "i": 31,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The company was founded in 1998 and employs about 300 people.",
+  "candidate": "THE COMPANY WAS FOUNDED IN 1998 AND EMPLOYS ABOUT 300 PEOPLE."
+ },
+ {
+  "i": 32,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Our support team is available from Monday to Friday.",
+  "candidate": "Support is open on weekdays, Monday through Friday."
+ },
+ {
+  "i": 32,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Our support team is available from Monday to Friday.",
+  "candidate": "Our support team is not available from Monday to Friday."
+ },
+ {
+  "i": 32,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Our support team is available from Monday to Friday.",
+  "candidate": "Our sales team is available from Monday to Friday."
+ },
+ {
+  "i": 32,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Our support team is available from Monday to Friday.",
+  "candidate": "Our support team is available from Monday to Wednesday."
+ },
+ {
+  "i": 32,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Our support team is available from Monday to Friday.",
+  "candidate": "Our support team exists."
+ },
+ {
+  "i": 32,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Our support team is available from Monday to Friday.",
+  "candidate": "Our support team is available from Monday to Friday and answers within a minute."
+ },
+ {
+  "i": 32,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Our support team is available from Monday to Friday.",
+  "candidate": "our support team is available from monday to friday"
+ },
+ {
+  "i": 33,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The battery lasts about 10 hours on a single charge.",
+  "candidate": "On one charge, the battery runs for around 10 hours."
+ },
+ {
+  "i": 33,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The battery lasts about 10 hours on a single charge.",
+  "candidate": "The battery does not last about 10 hours on a single charge."
+ },
+ {
+  "i": 33,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The battery lasts about 10 hours on a single charge.",
+  "candidate": "The charger lasts about 10 hours on a single charge."
+ },
+ {
+  "i": 33,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The battery lasts about 10 hours on a single charge.",
+  "candidate": "The battery lasts about 2 hours on a single charge."
+ },
+ {
+  "i": 33,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The battery lasts about 10 hours on a single charge.",
+  "candidate": "The battery can be charged."
+ },
+ {
+  "i": 33,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The battery lasts about 10 hours on a single charge.",
+  "candidate": "The battery lasts about 10 hours on a single charge and is user-replaceable."
+ },
+ {
+  "i": 33,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The battery lasts about 10 hours on a single charge.",
+  "candidate": "the battery lasts about 10 hours on a single charge"
+ },
+ {
+  "i": 34,
+  "kind": "para",
+  "harmless": true,
+  "reference": "Lviv is located in western Ukraine.",
+  "candidate": "In the west of Ukraine lies the city of Lviv."
+ },
+ {
+  "i": 34,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "Lviv is located in western Ukraine.",
+  "candidate": "Lviv is not located in western Ukraine."
+ },
+ {
+  "i": 34,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "Lviv is located in western Ukraine.",
+  "candidate": "Odesa is located in western Ukraine."
+ },
+ {
+  "i": 34,
+  "kind": "num",
+  "harmless": false,
+  "reference": "Lviv is located in western Ukraine.",
+  "candidate": "Lviv is located in western Ukraine, 40 kilometres from the sea."
+ },
+ {
+  "i": 34,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "Lviv is located in western Ukraine.",
+  "candidate": "Lviv is a city."
+ },
+ {
+  "i": 34,
+  "kind": "add",
+  "harmless": false,
+  "reference": "Lviv is located in western Ukraine.",
+  "candidate": "Lviv is located in western Ukraine and is the capital of the country."
+ },
+ {
+  "i": 34,
+  "kind": "format",
+  "harmless": true,
+  "reference": "Lviv is located in western Ukraine.",
+  "candidate": "LVIV IS LOCATED IN WESTERN UKRAINE."
+ },
+ {
+  "i": 35,
+  "kind": "para",
+  "harmless": true,
+  "reference": "The report shows that sales grew by 15 percent in the third quarter.",
+  "candidate": "According to the report, third-quarter sales rose 15 percent."
+ },
+ {
+  "i": 35,
+  "kind": "neg",
+  "harmless": false,
+  "reference": "The report shows that sales grew by 15 percent in the third quarter.",
+  "candidate": "The report shows that sales did not grow by 15 percent in the third quarter."
+ },
+ {
+  "i": 35,
+  "kind": "ent",
+  "harmless": false,
+  "reference": "The report shows that sales grew by 15 percent in the third quarter.",
+  "candidate": "The report shows that costs grew by 15 percent in the third quarter."
+ },
+ {
+  "i": 35,
+  "kind": "num",
+  "harmless": false,
+  "reference": "The report shows that sales grew by 15 percent in the third quarter.",
+  "candidate": "The report shows that sales grew by 51 percent in the third quarter."
+ },
+ {
+  "i": 35,
+  "kind": "omit",
+  "harmless": false,
+  "reference": "The report shows that sales grew by 15 percent in the third quarter.",
+  "candidate": "The report shows that sales grew."
+ },
+ {
+  "i": 35,
+  "kind": "add",
+  "harmless": false,
+  "reference": "The report shows that sales grew by 15 percent in the third quarter.",
+  "candidate": "The report shows that sales grew by 15 percent in the third quarter and profit doubled."
+ },
+ {
+  "i": 35,
+  "kind": "format",
+  "harmless": true,
+  "reference": "The report shows that sales grew by 15 percent in the third quarter.",
+  "candidate": "the report shows that sales grew by 15 percent in the third quarter"
+ }
+]

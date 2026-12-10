@@ -1,0 +1,39 @@
+references 36 | dev 18 | test 18
+
+AUC: harmless (paraphrase + formatting) vs each defect  [and harmless = paraphrase only]
+model                               neg    ent    num   omit    add   role
+MiniLM-L6-v2                       0.76   0.88   0.63   0.94   0.76   0.32   | para only: 0.59 0.77 0.34 0.89 0.54 0.04
+bge-small-en-v1.5                  0.87   0.82   0.80   0.94   0.74   0.27   | para only: 0.76 0.64 0.61 0.88 0.51 0.04
+e5-small-v2                        0.84   0.87   0.82   0.97   0.84   0.28   | para only: 0.69 0.73 0.64 0.93 0.68 0.04
+openai-text-embedding-3-small      0.55   0.69   0.43   0.92   0.53   0.41   | para only: 0.40 0.57 0.28 0.90 0.37 0.24
+
+TEST half at the threshold chosen on the dev half (misses: defect passes; false alarm: harmless fails)
+MiniLM-L6-v2                     thr 0.912 | false alarm   22% | neg miss  22% (6-44) | ent miss  22% (6-44) | num miss  61% (39-83) | omit miss   6% (0-17) | add miss  33% (11-56) | role miss 100% (100-100)
+bge-small-en-v1.5                thr 0.960 | false alarm   31% | neg miss   6% (0-17) | ent miss   6% (0-17) | num miss  17% (0-39) | omit miss   0% (0-0) | add miss  22% (6-44) | role miss 100% (100-100)
+e5-small-v2                      thr 0.979 | false alarm   19% | neg miss  11% (0-28) | ent miss  11% (0-28) | num miss  33% (11-56) | omit miss   6% (0-17) | add miss  17% (0-33) | role miss 100% (100-100)
+openai-text-embedding-3-small    thr 0.870 | false alarm   28% | neg miss  56% (33-78) | ent miss  44% (22-67) | num miss  78% (56-94) | omit miss   0% (0-0) | add miss  72% (50-94) | role miss  67% (0-100)
+
+Decision rule: a model "fixes it" only if misses on negation AND entity swap are both < 20% with false alarms < 10% on the test half:
+  MiniLM-L6-v2                     negation miss 22%, entity miss 22%, false alarm 22% -> no
+  bge-small-en-v1.5                negation miss 6%, entity miss 6%, false alarm 31% -> no
+  e5-small-v2                      negation miss 11%, entity miss 11%, false alarm 19% -> no
+  openai-text-embedding-3-small    negation miss 56%, entity miss 44%, false alarm 28% -> no
+
+HYBRID (numbers and capitalised entities must match, then similarity >= dev threshold), TEST half:
+MiniLM-L6-v2                     false alarm   39% | neg miss  22% | ent miss  22% | num miss  33% | omit miss   0% | add miss  33% | role miss  67%
+bge-small-en-v1.5                false alarm   44% | neg miss   6% | ent miss   6% | num miss  17% | omit miss   0% | add miss  22% | role miss  67%
+e5-small-v2                      false alarm   36% | neg miss  11% | ent miss  11% | num miss  28% | omit miss   0% | add miss  17% | role miss  67%
+openai-text-embedding-3-small    false alarm   44% | neg miss  56% | ent miss  44% | num miss  50% | omit miss   0% | add miss  72% | role miss  33%
+
+Median similarity by kind (all references):
+  MiniLM-L6-v2                     format=0.987 para=0.912 neg=0.874 ent=0.834 num=0.943 omit=0.757 add=0.899 role=0.988
+  bge-small-en-v1.5                format=0.989 para=0.941 neg=0.887 ent=0.926 num=0.922 omit=0.849 add=0.941 role=0.995
+  e5-small-v2                      format=0.995 para=0.975 neg=0.963 ent=0.965 num=0.971 omit=0.930 add=0.966 role=0.998
+  openai-text-embedding-3-small    format=0.922 para=0.871 neg=0.876 ent=0.833 num=0.904 omit=0.724 add=0.880 role=0.910
+
+HYBRID v2 (every number and capitalised entity of the reference must appear in the candidate, no new numbers or number words, then similarity >= dev threshold), TEST half:
+MiniLM-L6-v2                     false alarm   25% | neg miss  22% | ent miss  22% | num miss   0% | omit miss   0% | add miss  33% | role miss 100%
+bge-small-en-v1.5                false alarm   33% | neg miss   6% | ent miss   6% | num miss   0% | omit miss   0% | add miss  22% | role miss 100%
+e5-small-v2                      false alarm   25% | neg miss  11% | ent miss  11% | num miss   0% | omit miss   0% | add miss  17% | role miss 100%
+openai-text-embedding-3-small    false alarm   31% | neg miss  56% | ent miss  44% | num miss   6% | omit miss   0% | add miss  61% | role miss  67%
+(v2 ignores the negation and role swap, which carry no number or entity; its false alarms come from paraphrases that drop or rename an entity or number word.)
