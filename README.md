@@ -17,7 +17,7 @@ python3 scripts/analyze.py     # from the repository root; no keys needed
 The hybrid check has two versions. The first had a bug (it lost the entities of upper-cased text); the second was written after seeing the first one's results and is marked as post hoc in the output. Thresholds are chosen on a dev half of the references and reported on the other half (18 each), so intervals are wide.
 
 ## Limits
-Short English sentences, hand-written defects, four embedding models, one rule for picking a threshold, no human labels.
+One author wrote both the paraphrases and the wrong copies (no independent writer). The paraphrases change more words (median word overlap with the reference 0.43) than the wrong copies, which are minimal edits (0.77), and similarity tracks word overlap (rank correlation about 0.55 for all four models): see `scripts/overlap.py` and `results/overlap.txt`. A second author and overlap-matched pairs are the next step. Short English sentences, hand-written defects, four embedding models, one rule for picking a threshold, no human labels.
 
 ## Licence
 Code MIT (`LICENSE`), data CC BY 4.0 (`LICENSE-DATA`).
